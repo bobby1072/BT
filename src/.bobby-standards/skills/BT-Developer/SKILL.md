@@ -69,6 +69,8 @@ Keep dependencies flowing downward: Api -> Services -> Persistence -> Schemas. A
 - Braces use Allman style (opening brace on its own line).
 - Multi-line parameter lists and initializers use trailing commas.
 - Prefer expression-bodied members where they stay readable.
+- Put properties at the top, followed by constructors, then methods.
+- Group methods by visibility: `public`, then `internal`, then `private`. Within each visibility group, put instance methods before static methods. Visibility takes priority: a `public static` method comes before an `internal` instance method.
 
 ## Naming
 
